@@ -697,13 +697,6 @@
     if (m === "none") return "خدمة التعرّف على الصوت غير متاحة على هذا الجهاز.";
     return "الفحص بمطابقة الكلمات، وليس درجة نطق فونيمية.";
   }
-  function phraseById(id) {
-    for (var i = 0; i < SECTIONS.length; i++) {
-      var ph = SECTIONS[i].phrases;
-      for (var j = 0; j < ph.length; j++) if (ph[j][0] === id) return ph[j];
-    }
-    return null;
-  }
   function speechRoot() {
     var r = $("speech-root");
     if (!r) {
